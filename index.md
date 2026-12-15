@@ -1,3 +1,3 @@
 ---
-poyi: Welcome to my blog! 
+theme: Welcome to my blog! 
 ---
